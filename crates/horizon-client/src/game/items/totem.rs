@@ -128,6 +128,8 @@ impl Game<'_> {
                 *cell = None;
             }
         }
+                self.auto_totem();
+        
         self.award_stat("used", &protector.item, 1);
         self.trigger_item("minecraft:used_totem", &protector);
         // ItemStack.causeUseVibration: the totem's use effects make one.
